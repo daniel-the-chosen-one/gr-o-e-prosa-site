@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grão &amp; Prosa | Cafeteria Artesanal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo principal</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">☕ Grão <span class="logo__amp">&amp;</span> Prosa</a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a class="nav__link" href="#cardapio">Cardápio</a>
+        <a class="nav__link" href="#sobre">Sobre</a>
+        <a class="nav__link" href="#contato">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Alternar tema claro e escuro">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Abrir menu"
+                aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow">Cafeteria artesanal</p>
+        <h1 class="hero__title">O sabor autêntico do café.</h1>
+        <p class="hero__text">
+          Grãos selecionados, moídos na hora, para pessoas que valorizam os
+          pequenos momentos. Venha conhecer a nossa prosa.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#cardapio">Ver cardápio</a>
+          <a class="btn btn--ghost" href="#contato">Fale conosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="section" id="cardapio">
+      <div class="container">
+        <p class="eyebrow">Um convite para experimentar</p>
+        <h2 class="section__title">Nosso Cardápio</h2>
+        <p class="section__subtitle">Destaques da casa</p>
+
+        <div class="tabs" role="tablist" aria-label="Filtrar cardápio">
+          <button class="tab is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="tab" data-filter="cafes" role="tab" aria-selected="false">Cafés</button>
+          <button class="tab" data-filter="salgados" role="tab" aria-selected="false">Salgados</button>
+          <button class="tab" data-filter="doces" role="tab" aria-selected="false">Doces</button>
+        </div>
+
+        <div class="carousel">
+          <button class="carousel__btn" id="prevBtn" aria-label="Produto anterior">←</button>
+          <div class="carousel__track" id="productTrack" aria-live="polite"></div>
+          <button class="carousel__btn" id="nextBtn" aria-label="Próximo produto">→</button>
+        </div>
+
+        <p class="carousel__note">
+          As fotos são ilustrativas. Deslize ou use as setas para explorar os produtos.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section section--alt" id="sobre">
+      <div class="container">
+        <p class="eyebrow">Nossa História</p>
+        <h2 class="section__title">Grão &amp; Prosa</h2>
+        <p class="section__lead">
+          Nascemos do desejo de conectar pessoas através de grãos excepcionais.
+          A Grão &amp; Prosa é mais que uma cafeteria, é um refúgio urbano onde
+          cada xícara conta uma história de dedicação.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat__num" data-target="12">0</span>
+            <span class="stat__label">Produtores Locais</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="8500">0</span>
+            <span class="stat__label">Xícaras Servidas</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="7">0</span>
+            <span class="stat__label">Anos de Tradição</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section" id="contato">
+      <div class="container container--narrow">
+        <p class="eyebrow">Fale Conosco</p>
+        <h2 class="section__title">Vamos prosear</h2>
+
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Seu nome" />
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="voce@email.com" />
+          </div>
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como podemos ajudar?"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Mensagem</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">Grão &amp; Prosa <span>Cafeteria Artesanal</span></p>
+      <p>📍 Rua das Laranjeiras, 123 - Centro</p>
+      <p>🕒 Seg a Sáb: 08h às 20h | Dom: 09h às 15h</p>
+    </div>
+  </footer>
+
+  <!-- PAINEL DE ACESSIBILIDADE -->
+  <button class="a11y-btn" id="a11yToggle" aria-label="Abrir opções de acessibilidade" aria-expanded="false">
+    ♿ <span>Acessibilidade</span>
+  </button>
+
+  <aside class="a11y-panel" id="a11yPanel" aria-hidden="true">
+    <div class="a11y-panel__head">
+      <h2>✕ Acessibilidade</h2>
+      <button class="a11y-panel__close" id="a11yClose" aria-label="Fechar painel">✕</button>
+    </div>
+    <p class="a11y-panel__lead">Personalize a visualização da página.</p>
+
+    <div class="a11y-grid">
+      <button class="a11y-opt" data-action="font-down">A− Fonte</button>
+      <button class="a11y-opt" data-action="font-up">A+ Fonte</button>
+      <button class="a11y-opt" data-action="contrast">Alto contraste</button>
+      <button class="a11y-opt" data-action="grayscale">Escala de cinza</button>
+      <button class="a11y-opt" data-action="underline">Sublinhar links</button>
+      <button class="a11y-opt" data-action="reset">Restaurar padrão</button>
+    </div>
+
+    <p class="a11y-panel__status" id="a11yStatus" role="status" aria-live="polite">
+      Configurações padrão ativas.
+    </p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
